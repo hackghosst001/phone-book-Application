@@ -41,14 +41,6 @@ file handling, and input validation.
 
 ---------------------------------------------------
 
-## 📁 Project Structure
-
-contact_book/
-│
-├── contact_book.py
-├── contacts.txt
-└── README.md
-
 ## How to run this project
 
 - Ensure Python is installed on your system.
@@ -58,3 +50,14 @@ contact_book/
 - Navigate to the project directory
 
 - command->'python conatact_book.py'
+
+---------------------------------------------------------
+
+
+## 📁 Project Structure
+```text
+contact_book/
+│
+├── contact_book.py
+├── contacts.txt
+└── README.md
